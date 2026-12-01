@@ -42,51 +42,51 @@
   </g>
   <g>
     <rect x="32" y="342.0" width="19" height="2.0" rx="4" fill="#2f81f7" />
-    <text class="muted" x="41.5" y="361" text-anchor="middle" style="font-size:9px">Dec</text>
+    <text class="muted" x="41.5" y="361" text-anchor="middle" style="font-size:9px">Jan</text>
   </g>
   <g>
     <rect x="61" y="342.0" width="19" height="2.0" rx="4" fill="#2f81f7" />
-    <text class="muted" x="70.5" y="361" text-anchor="middle" style="font-size:9px">Jan</text>
+    <text class="muted" x="70.5" y="361" text-anchor="middle" style="font-size:9px">Feb</text>
   </g>
   <g>
     <rect x="90" y="342.0" width="19" height="2.0" rx="4" fill="#2f81f7" />
-    <text class="muted" x="99.5" y="361" text-anchor="middle" style="font-size:9px">Feb</text>
+    <text class="muted" x="99.5" y="361" text-anchor="middle" style="font-size:9px">Mar</text>
   </g>
   <g>
     <rect x="119" y="342.0" width="19" height="2.0" rx="4" fill="#2f81f7" />
-    <text class="muted" x="128.5" y="361" text-anchor="middle" style="font-size:9px">Mar</text>
+    <text class="muted" x="128.5" y="361" text-anchor="middle" style="font-size:9px">Apr</text>
   </g>
   <g>
     <rect x="148" y="342.0" width="19" height="2.0" rx="4" fill="#2f81f7" />
-    <text class="muted" x="157.5" y="361" text-anchor="middle" style="font-size:9px">Apr</text>
+    <text class="muted" x="157.5" y="361" text-anchor="middle" style="font-size:9px">May</text>
   </g>
   <g>
-    <rect x="177" y="342.0" width="19" height="2.0" rx="4" fill="#2f81f7" />
-    <text class="muted" x="186.5" y="361" text-anchor="middle" style="font-size:9px">May</text>
+    <rect x="177" y="340.0" width="19" height="4.0" rx="4" fill="#2f81f7" />
+    <text class="muted" x="186.5" y="361" text-anchor="middle" style="font-size:9px">Jun</text>
   </g>
   <g>
-    <rect x="206" y="340.0" width="19" height="4.0" rx="4" fill="#2f81f7" />
-    <text class="muted" x="215.5" y="361" text-anchor="middle" style="font-size:9px">Jun</text>
+    <rect x="206" y="301.5" width="19" height="42.5" rx="4" fill="#2f81f7" />
+    <text class="muted" x="215.5" y="361" text-anchor="middle" style="font-size:9px">Jul</text>
   </g>
   <g>
-    <rect x="235" y="301.5" width="19" height="42.5" rx="4" fill="#2f81f7" />
-    <text class="muted" x="244.5" y="361" text-anchor="middle" style="font-size:9px">Jul</text>
+    <rect x="235" y="270.6" width="19" height="73.4" rx="4" fill="#2f81f7" />
+    <text class="muted" x="244.5" y="361" text-anchor="middle" style="font-size:9px">Aug</text>
   </g>
   <g>
-    <rect x="264" y="270.6" width="19" height="73.4" rx="4" fill="#2f81f7" />
-    <text class="muted" x="273.5" y="361" text-anchor="middle" style="font-size:9px">Aug</text>
+    <rect x="264" y="266.0" width="19" height="78.0" rx="4" fill="#2f81f7" />
+    <text class="muted" x="273.5" y="361" text-anchor="middle" style="font-size:9px">Sep</text>
   </g>
   <g>
-    <rect x="293" y="266.0" width="19" height="78.0" rx="4" fill="#2f81f7" />
-    <text class="muted" x="302.5" y="361" text-anchor="middle" style="font-size:9px">Sep</text>
+    <rect x="293" y="252.0" width="19" height="92.0" rx="4" fill="#2f81f7" />
+    <text class="muted" x="302.5" y="361" text-anchor="middle" style="font-size:9px">Oct</text>
   </g>
   <g>
-    <rect x="322" y="252.0" width="19" height="92.0" rx="4" fill="#2f81f7" />
-    <text class="muted" x="331.5" y="361" text-anchor="middle" style="font-size:9px">Oct</text>
+    <rect x="322" y="295.0" width="19" height="49.0" rx="4" fill="#2f81f7" />
+    <text class="muted" x="331.5" y="361" text-anchor="middle" style="font-size:9px">Nov</text>
   </g>
   <g>
-    <rect x="351" y="295.0" width="19" height="49.0" rx="4" fill="#2f81f7" />
-    <text class="muted" x="360.5" y="361" text-anchor="middle" style="font-size:9px">Nov</text>
+    <rect x="351" y="342.0" width="19" height="2.0" rx="4" fill="#2f81f7" />
+    <text class="muted" x="360.5" y="361" text-anchor="middle" style="font-size:9px">Dec</text>
   </g>
-  <text class="muted" x="396" y="410" text-anchor="end">Updated 2026-11-30</text>
+  <text class="muted" x="396" y="410" text-anchor="end">Updated 2026-12-01</text>
 </svg>
