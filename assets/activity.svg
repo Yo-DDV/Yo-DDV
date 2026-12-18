@@ -22,7 +22,7 @@
   <text class="subtitle" x="28" y="60">Trailing twelve months of public GitHub data</text>
   <g>
     <rect class="panel" x="28" y="78" width="196" height="70" rx="8" />
-    <text class="metric" x="44" y="108">6,885</text>
+    <text class="metric" x="44" y="108">6,939</text>
     <text class="label" x="44" y="132">public contributions</text>
   </g>
   <g>
@@ -65,23 +65,23 @@
     <text class="muted" x="412" y="268" text-anchor="middle">Jun</text>
   </g>
   <g>
-    <rect x="461" y="218.0" width="44" height="32.0" rx="4" fill="#2f81f7" />
+    <rect x="461" y="219.1" width="44" height="30.9" rx="4" fill="#2f81f7" />
     <text class="muted" x="483" y="268" text-anchor="middle">Jul</text>
   </g>
   <g>
-    <rect x="532" y="194.8" width="44" height="55.2" rx="4" fill="#2f81f7" />
+    <rect x="532" y="196.7" width="44" height="53.3" rx="4" fill="#2f81f7" />
     <text class="muted" x="554" y="268" text-anchor="middle">Aug</text>
   </g>
   <g>
-    <rect x="603" y="191.4" width="44" height="58.6" rx="4" fill="#2f81f7" />
+    <rect x="603" y="193.4" width="44" height="56.6" rx="4" fill="#2f81f7" />
     <text class="muted" x="625" y="268" text-anchor="middle">Sep</text>
   </g>
   <g>
-    <rect x="674" y="180.8" width="44" height="69.2" rx="4" fill="#2f81f7" />
+    <rect x="674" y="183.2" width="44" height="66.8" rx="4" fill="#2f81f7" />
     <text class="muted" x="696" y="268" text-anchor="middle">Oct</text>
   </g>
   <g>
-    <rect x="745" y="205.2" width="44" height="44.8" rx="4" fill="#2f81f7" />
+    <rect x="745" y="206.7" width="44" height="43.3" rx="4" fill="#2f81f7" />
     <text class="muted" x="767" y="268" text-anchor="middle">Nov</text>
   </g>
   <g>
